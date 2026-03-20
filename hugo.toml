@@ -58,7 +58,7 @@ lastmod = [
 
 [imaging]
 _merge = "shallow"
-quality = 75
+quality = 100
 
 # -------------------------------------------------------------------------------------
 # Menu Configuration
@@ -78,7 +78,7 @@ name = "归档"
 url = "/archives/"
 # title will be shown when you hover on this menu link
 title = ""
-weight = 1
+weight = 2
 
 # FixIt 0.2.14 | NEW add user-defined content to menu items
 [menus.main.params]
@@ -101,7 +101,7 @@ post = ""
 name = "分类"
 url = "/categories/"
 title = ""
-weight = 2
+weight = 3
 
 [menus.main.params]
 icon = "fa-solid fa-folder-tree"
@@ -114,20 +114,36 @@ post = ""
 name = "标签"
 url = "/tags/"
 title = ""
-weight = 3
+weight = 4
+
+[menus.main.params]
+icon = "fa-solid fa-tags"
 
 [[menus.main]]
-identifier = "tags"
+identifier = "sca"
+parent = ""
+pre = ""
+post = ""
+name = "SCA"
+url = "/sca-doc/"
+title = ""
+weight = 1
+
+[menus.main.params]
+icon = "fa-solid fa-microchip"
+
+[[menus.main]]
+identifier = "aboutme"
 parent = ""
 pre = ""
 post = ""
 name = "关于我"
 url = "/aboutme/"
-title = ""
-weight = 4
+title = "aboutme"
+weight = 5
 
 [menus.main.params]
-icon = "fa-solid fa-tags"
+icon = "fa-regular fa-face-meh-blank"
 
 # -------------------------------------------------------------------------------------
 # Related content Configuration
@@ -430,11 +446,11 @@ collection = "collections"
 # FixIt 0.2.15 | CHANGED FixIt theme version
 version = "0.4.X" # e.g. "0.2.X", "0.2.15", "v0.2.15" etc.
 # site description
-description = "123123"
+description = ""
 # site keywords
-keywords = []
+keywords = ["side-channel-analysis"]
 # site default theme ["light", "dark", "auto"]
-defaultTheme = "auto"
+defaultTheme = "light"
 # which hash function used for SRI, when empty, no SRI is used
 # ["sha256", "sha384", "sha512", "md5"]
 fingerprint = ""
@@ -505,7 +521,7 @@ dark = "#252627"
 
 # Search config
 [params.search]
-enable = false
+enable = true
 # type of search engine ["algolia", "fuse", "cse", "post-chat"]
 type = "fuse"
 # max index length of the chunked content
@@ -567,7 +583,7 @@ mobileMode = "auto"
 # URL of the LOGO
 logo = ""
 # title name
-name = ""
+name = "M0nk3y: Everything is fake, Except SCA！"
 # you can add extra information before the name (HTML format is supported), such as icons
 pre = ""
 # you can add extra information after the name (HTML format is supported), such as icons
@@ -606,11 +622,11 @@ copyright = true
 # whether to show the author
 author = true
 # Site creation year
-since = ""
+since = "2022"
 # FixIt 0.2.12 | NEW Public network security only in China (HTML format is supported)
 gov = ""
 # ICP info only in China (HTML format is supported)
-icp = ""
+icp = "<p><a href='https://beian.miit.gov.cn/#/Integrated/index' target='_blank'>ICP备案号：桂ICP备2025067935号</a></p><link>"
 # license info (HTML format is supported)
 license = ""
 
@@ -625,9 +641,9 @@ themeLogo = true
 enable = false
 animate = true
 icon = "fa-solid fa-heartbeat"
-pre = ""
-value = ""
-# e.g. "2021-12-18T16:15:22+08:00"
+pre = "网站:"
+value = "2022-01-02T13:16:52+17:14"
+# e.g. "2022-01-02T13:16:52+17:14"
 
 # FixIt 0.2.17 | NEW footer lines order, optional values: ["first", 0, 1, 2, 3, 4, 5, "last"]
 [params.footer.order]
@@ -682,30 +698,30 @@ maxCount = 10
 
 # FixIt 0.2.17 | NEW TagCloud config for tags page
 [params.tagcloud]
-enable = false
+enable = true
 min = 14 # Minimum font size in px
 max = 32 # Maximum font size in px
 peakCount = 10 # Maximum count of posts per tag
-orderby = "name" # Order of tags, optional values: ["name", "count"]
+orderby = "count" # Order of tags, optional values: ["name", "count"]
 
 # Home page config
 [params.home]
 
 # Home page profile
 [params.home.profile]
-enable = false
+enable = true
 # FixIt 0.4.0 | NEW Whether to show profile and content only in the first home page
 onlyFirstPage = false
 # Gravatar Email for preferred avatar in home page
-gravatarEmail = ""
+gravatarEmail = "i4mhmh@outlook.com"
 # URL of avatar shown in home page, default is author's avatar
-avatarURL = ""
+avatarURL = "/images/avatar.jpg"
 # FixIt 0.2.17 | NEW identifier of avatar menu link
-avatarMenu = ""
+avatarMenu = "aboutme"
 # title shown in home page (HTML format is supported)
-title = ""
+title = "我太爱侧信道攻击了，我上辈子可能是一根探针"
 # subtitle shown in home page (HTML format is supported)
-subtitle = ""
+subtitle = "你知道吗？侧信道攻击是唯一一种能被称为侧信道攻击的攻击方法！"
 # whether to use typeit animation for subtitle
 typeit = true
 # whether to show social links
@@ -721,7 +737,7 @@ paginate = 6
 
 # FixIt 0.2.16 | CHANGED Social config about the author
 [params.social]
-GitHub = ""
+GitHub = "i4mhmh"
 Linkedin = ""
 Twitter = ""
 Instagram = ""
@@ -783,7 +799,7 @@ Gitea = ""
 XMPP = ""
 Matrix = ""
 Bilibili = ""
-ORCID = ""
+ORCID = "0009-0008-4507-4165"
 Liberapay = ""
 Ko-Fi = ""
 BuyMeaCoffee = ""
@@ -808,8 +824,8 @@ TikTok = ""
 Credly = ""
 Bluesky = ""
 Phone = ""
-Email = ""
-RSS = true
+Email = "i4mhmh@outlook.com"
+RSS = false
 
 # custom social links like the following
 # [params.social.twitter]
@@ -888,7 +904,7 @@ name = "FixIt"
 # FixIt 0.2.12 | NEW PanguJS config
 [params.pangu]
 # For Chinese writing
-enable = false
+enable = true
 selector = "article" # FixIt 0.2.17 | NEW
 
 # FixIt 0.2.12 | NEW Watermark config
@@ -896,7 +912,7 @@ selector = "article" # FixIt 0.2.17 | NEW
 [params.watermark]
 enable = false
 # watermark's text (HTML format is supported)
-content = ""
+content = "M0nk3y guet"
 # watermark's transparency
 opacity = 0.1
 # watermark's width. unit: px
@@ -917,7 +933,7 @@ fontFamily = "inherit"
 # FixIt 0.3.10 | NEW Busuanzi count
 [params.busuanzi]
 # whether to enable busuanzi count
-enable = false
+enable = true
 # busuanzi count core script source. Default is https://vercount.one/js
 source = "https://vercount.one/js"
 # whether to show the site views
@@ -1036,7 +1052,7 @@ scrollpercent = false
 
 # FixIt 0.2.16 | NEW Reading progress bar
 [params.readingProgress]
-enable = false
+enable = true
 # Available values: ["left", "right"]
 start = "left"
 # Available values: ["top", "bottom"]
@@ -1049,7 +1065,7 @@ height = "2px"
 # FixIt 0.2.17 | NEW Progress bar in the top during page loading.
 # For more information: https://github.com/CodeByZach/pace
 [params.pace]
-enable = false
+enable = true
 # All available colors:
 # ["black", "blue", "green", "orange", "pink", "purple", "red", "silver", "white", "yellow"]
 color = "blue"
@@ -1146,7 +1162,7 @@ wrapper = true
 # code block mode
 # available modes: ["classic", "mac", "simple", ...]
 # if you set to custom value, you need to create a custom CSS for data-mode attribute
-mode = "classic"
+mode = "mac"
 # additional classes for the code block wrapper
 # e.g. "is-collapsed is-expanded line-nos-hidden line-wrapping"
 wrapperClass = ""

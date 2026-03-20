@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>笔记 - 分类 - M0nk3y</title>
+    <link>http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/</link>
+    <description>M0nk3y</description>
+    <generator>Hugo 0.157.0 &amp; FixIt v0.4.3</generator>
+    <language>zh-CN</language>
+    <managingEditor>i4mhmh@outlook.com (M0nk3y)</managingEditor>
+    <webMaster>i4mhmh@outlook.com (M0nk3y)</webMaster>
+    <copyright>M0nk3y</copyright>
+    <lastBuildDate>Thu, 19 Mar 2026 15:13:49 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>文献阅读笔记-Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis</title>
+      <link>http://localhost:1313/posts/b203b87/</link>
+      <pubDate>Thu, 12 Mar 2026 14:34:53 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
+      <guid>http://localhost:1313/posts/b203b87/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <description>&lt;p&gt;基于深度学习的侧信道分析技术受到侧信道分析社区的广泛关注，许多已有工作已证实该技术的有效性。然而，最近的研究发现了在现实侧信道分析场景中的挑战，即分析与攻击阶段对应的是不同的设备，现有模型存在可移植性的问题。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database</title>
+      <link>http://localhost:1313/posts/8554e79/</link>
+      <pubDate>Sun, 08 Mar 2026 22:11:31 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
+      <guid>http://localhost:1313/posts/8554e79/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <description>&lt;h1 class=&#34;heading-element&#34; id=&#34;摘要&#34;&gt;&lt;span&gt;摘要&lt;/span&gt;&#xA;  &lt;a href=&#34;#%e6%91%98%e8%a6%81&#34; class=&#34;heading-mark&#34;&gt;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&lt;p&gt;模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html itemscope itemtype="http://schema.org/WebPage" lang="zh-CN">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+    <meta name="robots" content="noodp" />
+    <title>文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database - M0nk3y</title><meta name="author" content="M0nk3y">
+<meta name="description" content="摘要 模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。
+"><meta name="keywords" content='side-channel-analysis'>
+  <meta itemprop="name" content="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database">
+  <meta itemprop="description" content="摘要 模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。">
+  <meta itemprop="datePublished" content="2026-03-08T22:11:31+08:00">
+  <meta itemprop="dateModified" content="2026-03-12T14:35:28+08:00">
+  <meta itemprop="wordCount" content="762">
+  <meta itemprop="keywords" content="side-channel-analysis"><meta property="og:url" content="http://localhost:1313/posts/8554e79/">
+  <meta property="og:site_name" content="M0nk3y">
+  <meta property="og:title" content="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database">
+  <meta property="og:description" content="摘要 模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-03-08T22:11:31+08:00">
+    <meta property="article:modified_time" content="2026-03-12T14:35:28+08:00">
+    <meta property="article:tag" content="基于深度学习的侧信道分析">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database">
+  <meta name="twitter:description" content="摘要 模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。">
+<meta name="application-name" content="FixIt">
+<meta name="apple-mobile-web-app-title" content="FixIt"><meta name="theme-color" data-light="#f8f8f8" data-dark="#252627" content="#f8f8f8"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="http://localhost:1313/posts/8554e79/" title="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database - M0nk3y" /><link rel="prev" type="text/html" href="http://localhost:1313/posts/1ad9200/" title="🚩长沙-ChangSha" /><link rel="next" type="text/html" href="http://localhost:1313/aboutme/" title="Aboutme" /><link rel="alternate" type="text/markdown" href="http://localhost:1313/posts/8554e79/index.md" title="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database - M0nk3y"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/lib/fontawesome-free/all.min.css"></noscript><link rel="preload" href="/lib/animate/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/lib/animate/animate.min.css"></noscript><script type="application/ld+json">
+  {
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "headline": "文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database",
+    "inLanguage": "zh-CN",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "http:\/\/localhost:1313\/posts\/8554e79\/"
+    },"genre": "posts","keywords": "基于深度学习的侧信道分析","wordcount":  762 ,
+    "url": "http:\/\/localhost:1313\/posts\/8554e79\/","datePublished": "2026-03-08T22:11:31+08:00","dateModified": "2026-03-12T14:35:28+08:00","license": "M0nk3y","publisher": {
+      "@type": "Organization",
+      "name": ""},"author": {
+        "@type": "Person",
+        "name": "M0nk3y"
+      },"description": ""
+  }
+  </script><script src="/js/head/color-scheme.min.js"></script></head>
+  <body data-instant-intensity="viewport" data-header-desktop="sticky" data-header-mobile="auto"><div class="wrapper" data-page-style="normal"><header class="desktop animate__faster" id="header-desktop">
+  <div class="header-wrapper">
+    <div class="header-title">
+      <a href="/" title="M0nk3y"><span class="header-title-text">M0nk3y: Everything is fake, Except SCA！</span></a><span class="header-subtitle"></span></div>
+    <nav>
+      <ul class="menu"><li class="menu-item">
+              <a class="menu-link" href="/sca-doc/"><i class="fa-solid fa-microchip fa-sm" aria-hidden="true"></i> SCA</a></li><li class="menu-item">
+              <a class="menu-link" href="/archives/"><i class="fa-solid fa-archive fa-sm" aria-hidden="true"></i> 归档</a></li><li class="menu-item">
+              <a class="menu-link" href="/categories/"><i class="fa-solid fa-folder-tree fa-sm" aria-hidden="true"></i> 分类</a></li><li class="menu-item">
+              <a class="menu-link" href="/tags/"><i class="fa-solid fa-tags fa-sm" aria-hidden="true"></i> 标签</a></li><li class="menu-item">
+              <a class="menu-link" href="/aboutme/" title="aboutme"><i class="fa-regular fa-face-meh-blank fa-sm" aria-hidden="true"></i> 关于我</a></li><li class="menu-item delimiter"></li><li class="menu-item search" id="search-desktop">
+            <input type="text" placeholder="搜索文章标题或内容……" id="search-input-desktop">
+            <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="搜索">
+              <i class="fa-solid fa-search" aria-hidden="true"></i>
+            </a>
+            <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="清空">
+              <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
+            </a>
+            <span class="search-button search-loading" id="search-loading-desktop">
+              <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+            </span>
+          </li><li class="menu-item theme-switch" role="button" aria-label="切换主题" title="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></li></ul>
+    </nav>
+  </div>
+</header><header class="mobile animate__faster" id="header-mobile">
+  <div class="header-container">
+    <div class="header-wrapper">
+      <div class="header-title">
+        <a href="/" title="M0nk3y"><span class="header-title-text">M0nk3y: Everything is fake, Except SCA！</span></a><span class="header-subtitle"></span></div>
+      <div class="theme-switch" role="button" aria-label="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></div>
+      <div class="menu-toggle" id="menu-toggle-mobile" role="button" aria-labelledby="menu-mobile">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <nav>
+      <ul class="menu" id="menu-mobile"><li class="search-wrapper">
+            <div class="search mobile" id="search-mobile">
+              <input type="text" placeholder="搜索文章标题或内容……" id="search-input-mobile">
+              <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="搜索">
+                <i class="fa-solid fa-search" aria-hidden="true"></i>
+              </a>
+              <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="清空">
+                <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
+              </a>
+              <span class="search-button search-loading" id="search-loading-mobile">
+                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+              </span>
+            </div>
+            <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
+              取消
+            </a>
+          </li><li class="menu-item"><a class="menu-link" href="/sca-doc/"><i class="fa-solid fa-microchip fa-sm" aria-hidden="true"></i> SCA</a></li><li class="menu-item"><a class="menu-link" href="/archives/"><i class="fa-solid fa-archive fa-sm" aria-hidden="true"></i> 归档</a></li><li class="menu-item"><a class="menu-link" href="/categories/"><i class="fa-solid fa-folder-tree fa-sm" aria-hidden="true"></i> 分类</a></li><li class="menu-item"><a class="menu-link" href="/tags/"><i class="fa-solid fa-tags fa-sm" aria-hidden="true"></i> 标签</a></li><li class="menu-item"><a class="menu-link" href="/aboutme/" title="aboutme"><i class="fa-regular fa-face-meh-blank fa-sm" aria-hidden="true"></i> 关于我</a></li><li class="menu-item menu-system"></li>
+      </ul>
+    </nav>
+  </div>
+</header><div class="search-dropdown desktop">
+    <div id="search-dropdown-desktop"></div>
+  </div>
+  <div class="search-dropdown mobile">
+    <div id="search-dropdown-mobile"></div>
+  </div><main class="fi-container"><aside class="aside-collection animate__animated animate__fadeIn animate__faster" aria-label="合集"></aside>
+
+  <article class="page single">
+    <div class="header"><h1 class="single-title animate__animated animate__flipInX"><span>文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database</span>
+      </h1></div><div class="post-meta">
+      <div class="post-meta-line"><span class="post-author"><a href="https://github.com/i4mhmh" title="作者" target="_blank" rel="external nofollow noopener noreferrer author" class="author"><img class="avatar" src='/images/avatar.jpg' alt="M0nk3y" height="16" width="16">&nbsp;M0nk3y</a></span><span class="post-included-in">&nbsp;收录于 <a href="/categories/%E7%AC%94%E8%AE%B0/" class="post-category" title="分类 - 笔记"><i class="fa-regular fa-folder" aria-hidden="true"></i> 笔记</a></span></div><div class="post-meta-line"><span title="发布于 2026-03-08 22:11:31"><i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i><time datetime="2026-03-08">2026-03-08</time></span>&nbsp;<span title="更新于 2026-03-12 14:35:28"><i class="fa-regular fa-calendar-check me-1" aria-hidden="true"></i><time datetime="2026-03-12">2026-03-12</time></span>&nbsp;<span title="762 字"><i class="fa-solid fa-pencil-alt me-1" aria-hidden="true"></i>约 800 字</span>&nbsp;<span><i class="fa-regular fa-clock me-1" aria-hidden="true"></i>预计阅读 2 分钟</span>&nbsp;</div>
+    </div><div class="details toc" id="toc-static" data-kept="false">
+        <div class="details-summary toc-title">
+          <span>目录</span>
+          <span><i class="details-icon fa-solid fa-angle-right" aria-hidden="true"></i></span>
+        </div>
+        <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#建模类侧信道分析">建模类侧信道分析*</a></li>
+  </ul>
+</nav></div>
+      </div><div class="content" id="content"><h1 class="heading-element" id="摘要"><span>摘要</span>
+  <a href="#%e6%91%98%e8%a6%81" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h1><p>模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。</p>
+<ul>
+<li>文章标题：Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database</li>
+<li>文章作者：Ryad Benadjila<sup>1</sup>, Emmanuel Prouff<sup>1</sup>, Rémi Strullu<sup>1</sup>, Eleonora Cagli<sup>2</sup> and Cécile Dumas<sup>2</sup></li>
+<li>单位：CEA, LETI, MINATEC Campus, F-38054 Grenoble, France</li>
+<li>出处：<a href="https://link.springer.com/journal/13389" target="_blank" rel="external nofollow noopener noreferrer">Journal of Cryptographic Engineering</a>（JCEN）</li>
+<li>Published: 30 November 2019</li>
+</ul>
+<h1 class="heading-element" id="背景知识"><span>背景知识</span>
+  <a href="#%e8%83%8c%e6%99%af%e7%9f%a5%e8%af%86" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h1><h2 class="heading-element" id="建模类侧信道分析"><span>建模类侧信道分析*</span>
+  <a href="#%e5%bb%ba%e6%a8%a1%e7%b1%bb%e4%be%a7%e4%bf%a1%e9%81%93%e5%88%86%e6%9e%90" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><p>与非建模类侧信道分析不同，建模类侧信道分析假设分析者有一个与被攻击设备相同型号的副本设备，此分析方法分为两个阶段：建模阶段（profiling phase）及攻击阶段（attacking phase）。</p>
+<p>在建模阶段，攻击者指定密钥以及明文在副本设备上进行加密，同时对副本设备进行泄漏采集，将明文、密钥以及能量迹集合记作<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">D</mi><mrow><mi>p</mi><mi>r</mi><mi>o</mi><mi>f</mi><mi>i</mi><mi>l</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\mathcal{D}_{profiling}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathcal" style="margin-right:0.02778em;">D</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">p</span><span class="mord mathnormal mtight">ro</span><span class="mord mathnormal mtight" style="margin-right:0.10764em;">f</span><span class="mord mathnormal mtight">i</span><span class="mord mathnormal mtight" style="margin-right:0.01968em;">l</span><span class="mord mathnormal mtight">in</span><span class="mord mathnormal mtight" style="margin-right:0.03588em;">g</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span>，随后，通过构造泄露模型，对每条能量迹对应的中间值进行泄漏的刻画，（举例来说，对于AES-128密码算法，在本文中即对第一个S盒的输出作为中间值<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span></span></span></span>，即<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>b</mi><mi>o</mi><mi>x</mi><mo stretchy="false">(</mo><mi>p</mi><mo>⊕</mo><mi>j</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">Sbox(p \oplus j)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="mord mathnormal">b</span><span class="mord mathnormal">o</span><span class="mord mathnormal">x</span><span class="mopen">(</span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⊕</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span><span class="mclose">)</span></span></span></span>,泄露模型通常为汉明重量泄露模型hw、汉明距离泄露模型hd或者恒等泄漏模型id），将能量迹<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>l</mi></mrow><annotation encoding="application/x-tex">l</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span>与中间值<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi></mrow><annotation encoding="application/x-tex">z</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span></span></span></span>输入到机器学习模型<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi></mrow><annotation encoding="application/x-tex">f</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span>中进行训练，如公式1所示。
+</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>l</mi><mo separator="true">,</mo><mi>z</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">
+f(l,z)
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.04398em;">z</span><span class="mclose">)</span></span></span></span></span><center><img src=".\img\image-20260310212049434.png" alt="image-20260310212049434" style="zoom:30%; " /></center>
+<img src="./img/image-20260310213039868.png" alt="image-20260310213039868" style="zoom:33%;" />
+<img src="./img/image-20260310213057530.png" alt="image-20260310213057530" style="zoom:33%;" />
+<img src="./img/image-20260310213108510.png" alt="image-20260310213108510" style="zoom:33%;" />
+<img src="./img/image-20260310213152746.png" alt="image-20260310213152746" style="zoom:33%;" />
+<img src="./img/image-20260310213210169.png" alt="image-20260310213210169" style="zoom:33%;" />
+<img src="./img/image-20260310213224610.png" alt="image-20260310213224610" style="zoom:33%;" />
+<img src="./img/image-20260310213235457.png" alt="image-20260310213235457" style="zoom:33%;" />
+<img src="./img/image-20260310213248615.png" alt="image-20260310213248615" style="zoom:33%;" /></div><div class="post-footer" id="post-footer">
+  <div class="post-info">
+    <div class="post-info-line">
+      <div class="post-info-mod"><span title="更新于 2026-03-12 14:35:28">更新于 2026-03-12&nbsp;</span>
+      </div><div class="post-info-license">
+            <span>CC 4.0</span>
+          </div></div><div class="post-info-line">
+        <div class="post-info-md"><span><a href="/posts/8554e79/index.md" title="阅读原始文档" class="link-to-markdown">阅读原始文档</a></span><span><a href="vscode://file/C:%5cM0nk3y%5cmyblog%5ccontent%5cposts%5csca1%5cindex.md" title="在编辑器中打开" target="_blank" rel="external nofollow noopener noreferrer" class="link-to-vscode">在编辑器中打开</a></span></div>
+        <div class="post-info-share">
+          <span><a href="javascript:void(0);" title="分享到 X" data-sharer="twitter" data-url="http://localhost:1313/posts/8554e79/" data-title="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database" data-hashtags="基于深度学习的侧信道分析"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+  <a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="http://localhost:1313/posts/8554e79/" data-hashtag="基于深度学习的侧信道分析"><i class="fa-brands fa-facebook-square" aria-hidden="true"></i></a>
+  <a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="http://localhost:1313/posts/8554e79/" data-title="文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database"><i class="fa-brands fa-weibo" aria-hidden="true"></i></a>
+  </span>
+        </div>
+      </div></div>
+
+  <div class="post-info-more">
+    <section class="post-tags"><i class="fa-solid fa-tags me-1" aria-hidden="true"></i><a href="/tags/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/" class="post-tag" title="标签 - 基于深度学习的侧信道分析">基于深度学习的侧信道分析</a></section>
+    <section><span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
+    </section>
+  </div><div class="post-nav"><a href="/posts/1ad9200/" class="post-nav-item" rel="prev" title="🚩长沙-ChangSha"><i class="fa-solid fa-angle-left" aria-hidden="true"></i>🚩长沙-ChangSha</a><a href="/posts/b203b87/" class="post-nav-item" rel="next" title="文献阅读笔记-Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis">文献阅读笔记-Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis<i class="fa-solid fa-angle-right" aria-hidden="true"></i></a></div>
+</div>
+</article>
+
+  <aside class="toc" id="toc-auto" aria-label="目录"><h2 class="toc-title">目录&nbsp;<i class="toc-icon fa-solid fa-angle-down" aria-hidden="true"></i></h2>
+      <div class="toc-content" id="toc-content-auto"></div></aside><dialog id="toc-dialog" aria-labelledby="toc-dialog-title" role="dialog">
+      <div class="toc">
+        <h2 class="toc-title">目录</h2>
+        <div class="toc-content" id="toc-content-drawer"><nav >
+  <ul>
+    <li><a href="#建模类侧信道分析">建模类侧信道分析*</a></li>
+  </ul>
+</nav></div>
+      </div>
+    </dialog></main><footer class="footer">
+    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.157.0"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.3"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
+        </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright" aria-hidden="true"></i>
+            <span itemprop="copyrightYear">2022 - 2026</span><span class="author" itemprop="copyrightHolder">
+              <a href="https://github.com/i4mhmh" target="_blank" rel="external nofollow noopener noreferrer">M0nk3y</a></span></div><div class="footer-line visitor">
+          <span id="busuanzi_container_site_uv" title='总访客数'><i class="fa-regular fa-user me-1" aria-hidden="true"></i><span id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i></span></span><span id="busuanzi_container_site_pv" class="footer-divider" title='总访问量'><i class="fa-regular fa-eye me-1" aria-hidden="true"></i><span id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i></span></span>
+        </div><div class="footer-line beian"><span class="icp footer-divider"><p><a href='https://beian.miit.gov.cn/#/Integrated/index' target='_blank'>ICP备案号：桂ICP备2025067935号</a></p><link></span></div></div>
+  </footer></div><div class="widgets"><div class="fixed-buttons"><div class="fixed-button back-to-top animate__faster d-none" role="button" aria-label="回到顶部"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></div><div id="toc-drawer-button" class="fixed-button toc-drawer-button d-none" role="button" aria-label="目录"><i class="fa-solid fa-bars" aria-hidden="true"></i></div></div><div id="mask"></div><div class="reading-progress-bar" style="left: 0;top: 0;"></div><noscript>
+    <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
+  </noscript>
+</div><link rel="preload" href="/lib/katex/katex.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/lib/katex/katex.min.css"></noscript><link rel="stylesheet" href="/lib/cookieconsent/cookieconsent.min.css"><link rel="stylesheet" href="/lib/pace/themes/blue/pace-theme-minimal.css"><script src="/lib/autocomplete/autocomplete.min.js" defer></script><script src="/lib/fuse/fuse.min.js" defer></script><script src="/lib/sharer/sharer.min.js" async defer></script><script src="/lib/katex/copy-tex.min.js" defer></script><script src="/lib/cookieconsent/cookieconsent.min.js" defer></script><script src="/lib/pangu/pangu.min.js" defer></script><script src="/lib/pace/pace.min.js" async defer></script><script src="/js/config/8554e79bbb64a5fdba18bef05b23bbcd.js" defer></script><script src="/js/theme.min.js" defer></script></body>
+</html>
