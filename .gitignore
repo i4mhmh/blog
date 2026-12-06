@@ -1,0 +1,9 @@
+# Hugo 运行时与缓存
+.hugo_build.lock
+/resources/_gen/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
