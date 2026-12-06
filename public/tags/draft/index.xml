@@ -3,19 +3,19 @@
   <channel>
     <title>Draft - 标签 - M0nk3y</title>
     <link>http://localhost:1313/tags/draft/</link>
-    <description>123123</description>
+    <description>M0nk3y</description>
     <generator>Hugo 0.157.0 &amp; FixIt v0.4.3</generator>
     <language>zh-CN</language>
     <managingEditor>i4mhmh@outlook.com (M0nk3y)</managingEditor>
     <webMaster>i4mhmh@outlook.com (M0nk3y)</webMaster>
     <copyright>M0nk3y</copyright>
-    <lastBuildDate>Thu, 12 Mar 2026 14:35:47 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 15 Jun 2026 23:12:29 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/draft/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Index</title>
-      <link>http://localhost:1313/posts/b203b87/</link>
-      <pubDate>Thu, 12 Mar 2026 14:34:53 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://localhost:1313/posts/b203b87/</guid>
+      <link>http://localhost:1313/posts/d25f7ce/</link>
+      <pubDate>Mon, 25 May 2026 23:39:19 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
+      <guid>http://localhost:1313/posts/d25f7ce/</guid>
       <category domain="http://localhost:1313/categories/draft/">Draft</category>
       <description>Index</description>
     </item>

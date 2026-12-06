@@ -1,39 +1,51 @@
 <!DOCTYPE html>
 <html itemscope itemtype="http://schema.org/WebPage" lang="zh-CN">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
     <meta name="robots" content="noodp" />
-    <title>Sca Doc - M0nk3y</title><meta name="author" content="M0nk3y">
-<meta name="description" content=""><meta name="keywords" content='side-channel-analysis'>
-  <meta itemprop="name" content="Sca Doc">
+    <title>基于深度学习的侧信道分析指北 - M0nk3y</title><meta name="author" content="M0nk3y">
+<meta name="description" content="Learn to Start Roughly.
+本文将侧信道分析工作按应用场景划分为：面向高噪声场景的降噪方法、特征提取方法、
+经典与早期工作 (1999-2018) 论文题目 笔记链接 类别 公开年份 Differential Power Analysis- - 传家宝 1999 Towards sound approaches to counteract power-analysis attacks 传家宝 1999 Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems 传家宝 2001 Template Attacks 模板攻击 2003 A machine learning approach against a masked AES 机器学习 2014 Side-channel analysis and machine learning: A practical perspective 机器学习 2017 Applying Horizontal Clustering Side-Channel Attacks on Embedded ECC Implementations 聚类 2018 Breaking Cryptographic Implementations Using Deep Learning Techniques 模型构造 2016 Convolutional neural networks with data augmentation against jitter-based countermeasures - profiling attacks without pre-processing. 特征工程 2017 Leakage Detection with the x2-Test 泄漏检测 2018 2020年 论文题目 笔记链接 类别 公开年份 On What to Learn: Train or Adapt a Deeply Learned Profile? 迁移学习 2020 A Comprehensive Study of Deep Learning for Side-Channel Analysis 综合研究 2020 On the Influence of Optimizers in Deep Learning-Based Side-Channel Analysis 优化器研究 2020 Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Revisiting a Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Deep Learning based Side-Channel Attack: a New Profiling Methodology based on Multi-Label Classification 多标签分类 2020 SCARL: Side-Channel Analysis with Reinforcement Learning on the Ascon Authenticated Cipher 强化学习 2020 2021年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Physical Side-channel Analysis 系统综述 2021 Autoencoder Assist: An Efficient Profiling Attack on High-dimensional Datasets 自编码器 2021 Pay Attention to Raw Traces: A Deep Learning Architecture for End-to-End Profiling Attacks 端到端架构 2021 Whispering MLaaS: Exploiting Timing Channels to Compromise User Privacy in Deep Neural Networks 时序侧信道 2021 2022年 论文题目 笔记链接 类别 公开年份 Don&rsquo;t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking 方案感知建模 2022 Exploring Feature Selection Scenarios for Deep Learning-based Side-Channel Analysis 特征选择 2022 Model design and parameter optimization of CNN for side-channel cryptanalysis CNN优化 2022 2023年 论文题目 笔记链接 类别 公开年份 LightSCA: Lightweight Side-Channel Attack via Discrete Cosine Transform and Residual Networks 轻量化模型 2023 Portability profiled power analysis based on deep domain adaptation 域适应 2023 From Black Box to Glass Box: A Practical Review of Explainable Artificial Intelligence (XAI) 可解释性 2023 Lightweight but Not Easy: Side-channel Analysis of the Ascon Authenticated Cipher on a 32-bit Microcontroller 后量子密码 2023 Don&rsquo;t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking (TCHES) 方案感知建模 2023 2024年 论文题目 笔记链接 类别 公开年份 Creating from Noise: Trace Generations Using Diffusion Model for Side-Channel Attack 扩散模型 2024 EstraNet: An Efficient Shift-Invariant Transformer Network for Side-Channel Analysis Transformer网络 2024 UNIDLE: A Unified Framework for Deep Learning-based Side-channel Analysis 统一框架 2024 Design of Deep Learning Techniques for Side-Channel Attacks on Masked 128-bit AES Implementations 掩码防护 2024 Domain-Adaptive Power Profiling Analysis Strategy for the Metaverse 元域应用 2024 2025年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Side-channel Analysis Trends and Challenges 系统综述 2025 基于深度学习的侧信道分析综述 中文综述 2025 Machine Learning and Side-Channel Attacks on Post-Quantum Cryptography 后量子密码 2025 LeakDiT: Diffusion Transformers for Trace-Augmented Side-Channel Analysis 扩散Transformer 2025 Perceived Information Revisited II: Information-Theoretical Analysis of Deep-Learning Based Side-Channel Attacks 信息论分析 2025 Multi-byte side-channel attacks on chaotic block cipher: Autoencoder-based feature selection and CNN-Transformer collaborative attack framework 混沌密码 2025 FL-DPCSA: Federated learning with differential privacy for cache side-channel attack detection in edge-based smart grids 联邦学习 2025 Striving for understanding: Deconstructing neural networks in side-channel analysis 可解释性 2025 LD-PA: Distilling Univariate Leakage for Deep Learning-Based Profiling Attacks 泄漏蒸馏 2025 Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis 跨设备泛化 2025 Optimal Dimensionality Reduction using Conditional Variational AutoEncoder 变分自编码器 2025 "><meta name="keywords" content='side-channel-analysis'>
+  <meta itemprop="name" content="基于深度学习的侧信道分析指北">
+  <meta itemprop="description" content="Learn to Start Roughly.
+本文将侧信道分析工作按应用场景划分为：面向高噪声场景的降噪方法、特征提取方法、
+经典与早期工作 (1999-2018) 论文题目 笔记链接 类别 公开年份 Differential Power Analysis- - 传家宝 1999 Towards sound approaches to counteract power-analysis attacks 传家宝 1999 Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems 传家宝 2001 Template Attacks 模板攻击 2003 A machine learning approach against a masked AES 机器学习 2014 Side-channel analysis and machine learning: A practical perspective 机器学习 2017 Applying Horizontal Clustering Side-Channel Attacks on Embedded ECC Implementations 聚类 2018 Breaking Cryptographic Implementations Using Deep Learning Techniques 模型构造 2016 Convolutional neural networks with data augmentation against jitter-based countermeasures - profiling attacks without pre-processing. 特征工程 2017 Leakage Detection with the x2-Test 泄漏检测 2018 2020年 论文题目 笔记链接 类别 公开年份 On What to Learn: Train or Adapt a Deeply Learned Profile? 迁移学习 2020 A Comprehensive Study of Deep Learning for Side-Channel Analysis 综合研究 2020 On the Influence of Optimizers in Deep Learning-Based Side-Channel Analysis 优化器研究 2020 Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Revisiting a Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Deep Learning based Side-Channel Attack: a New Profiling Methodology based on Multi-Label Classification 多标签分类 2020 SCARL: Side-Channel Analysis with Reinforcement Learning on the Ascon Authenticated Cipher 强化学习 2020 2021年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Physical Side-channel Analysis 系统综述 2021 Autoencoder Assist: An Efficient Profiling Attack on High-dimensional Datasets 自编码器 2021 Pay Attention to Raw Traces: A Deep Learning Architecture for End-to-End Profiling Attacks 端到端架构 2021 Whispering MLaaS: Exploiting Timing Channels to Compromise User Privacy in Deep Neural Networks 时序侧信道 2021 2022年 论文题目 笔记链接 类别 公开年份 Don’t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking 方案感知建模 2022 Exploring Feature Selection Scenarios for Deep Learning-based Side-Channel Analysis 特征选择 2022 Model design and parameter optimization of CNN for side-channel cryptanalysis CNN优化 2022 2023年 论文题目 笔记链接 类别 公开年份 LightSCA: Lightweight Side-Channel Attack via Discrete Cosine Transform and Residual Networks 轻量化模型 2023 Portability profiled power analysis based on deep domain adaptation 域适应 2023 From Black Box to Glass Box: A Practical Review of Explainable Artificial Intelligence (XAI) 可解释性 2023 Lightweight but Not Easy: Side-channel Analysis of the Ascon Authenticated Cipher on a 32-bit Microcontroller 后量子密码 2023 Don’t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking (TCHES) 方案感知建模 2023 2024年 论文题目 笔记链接 类别 公开年份 Creating from Noise: Trace Generations Using Diffusion Model for Side-Channel Attack 扩散模型 2024 EstraNet: An Efficient Shift-Invariant Transformer Network for Side-Channel Analysis Transformer网络 2024 UNIDLE: A Unified Framework for Deep Learning-based Side-channel Analysis 统一框架 2024 Design of Deep Learning Techniques for Side-Channel Attacks on Masked 128-bit AES Implementations 掩码防护 2024 Domain-Adaptive Power Profiling Analysis Strategy for the Metaverse 元域应用 2024 2025年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Side-channel Analysis Trends and Challenges 系统综述 2025 基于深度学习的侧信道分析综述 中文综述 2025 Machine Learning and Side-Channel Attacks on Post-Quantum Cryptography 后量子密码 2025 LeakDiT: Diffusion Transformers for Trace-Augmented Side-Channel Analysis 扩散Transformer 2025 Perceived Information Revisited II: Information-Theoretical Analysis of Deep-Learning Based Side-Channel Attacks 信息论分析 2025 Multi-byte side-channel attacks on chaotic block cipher: Autoencoder-based feature selection and CNN-Transformer collaborative attack framework 混沌密码 2025 FL-DPCSA: Federated learning with differential privacy for cache side-channel attack detection in edge-based smart grids 联邦学习 2025 Striving for understanding: Deconstructing neural networks in side-channel analysis 可解释性 2025 LD-PA: Distilling Univariate Leakage for Deep Learning-Based Profiling Attacks 泄漏蒸馏 2025 Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis 跨设备泛化 2025 Optimal Dimensionality Reduction using Conditional Variational AutoEncoder 变分自编码器 2025">
   <meta itemprop="datePublished" content="2026-03-12T14:31:11+08:00">
-  <meta itemprop="dateModified" content="2026-03-12T14:31:28+08:00"><meta property="og:url" content="http://localhost:1313/sca-doc/">
+  <meta itemprop="dateModified" content="2026-03-20T14:46:16+08:00">
+  <meta itemprop="wordCount" content="872"><meta property="og:url" content="http://www.i4mhmh.cn/sca-doc/">
   <meta property="og:site_name" content="M0nk3y">
-  <meta property="og:title" content="Sca Doc">
+  <meta property="og:title" content="基于深度学习的侧信道分析指北">
+  <meta property="og:description" content="Learn to Start Roughly.
+本文将侧信道分析工作按应用场景划分为：面向高噪声场景的降噪方法、特征提取方法、
+经典与早期工作 (1999-2018) 论文题目 笔记链接 类别 公开年份 Differential Power Analysis- - 传家宝 1999 Towards sound approaches to counteract power-analysis attacks 传家宝 1999 Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems 传家宝 2001 Template Attacks 模板攻击 2003 A machine learning approach against a masked AES 机器学习 2014 Side-channel analysis and machine learning: A practical perspective 机器学习 2017 Applying Horizontal Clustering Side-Channel Attacks on Embedded ECC Implementations 聚类 2018 Breaking Cryptographic Implementations Using Deep Learning Techniques 模型构造 2016 Convolutional neural networks with data augmentation against jitter-based countermeasures - profiling attacks without pre-processing. 特征工程 2017 Leakage Detection with the x2-Test 泄漏检测 2018 2020年 论文题目 笔记链接 类别 公开年份 On What to Learn: Train or Adapt a Deeply Learned Profile? 迁移学习 2020 A Comprehensive Study of Deep Learning for Side-Channel Analysis 综合研究 2020 On the Influence of Optimizers in Deep Learning-Based Side-Channel Analysis 优化器研究 2020 Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Revisiting a Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Deep Learning based Side-Channel Attack: a New Profiling Methodology based on Multi-Label Classification 多标签分类 2020 SCARL: Side-Channel Analysis with Reinforcement Learning on the Ascon Authenticated Cipher 强化学习 2020 2021年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Physical Side-channel Analysis 系统综述 2021 Autoencoder Assist: An Efficient Profiling Attack on High-dimensional Datasets 自编码器 2021 Pay Attention to Raw Traces: A Deep Learning Architecture for End-to-End Profiling Attacks 端到端架构 2021 Whispering MLaaS: Exploiting Timing Channels to Compromise User Privacy in Deep Neural Networks 时序侧信道 2021 2022年 论文题目 笔记链接 类别 公开年份 Don’t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking 方案感知建模 2022 Exploring Feature Selection Scenarios for Deep Learning-based Side-Channel Analysis 特征选择 2022 Model design and parameter optimization of CNN for side-channel cryptanalysis CNN优化 2022 2023年 论文题目 笔记链接 类别 公开年份 LightSCA: Lightweight Side-Channel Attack via Discrete Cosine Transform and Residual Networks 轻量化模型 2023 Portability profiled power analysis based on deep domain adaptation 域适应 2023 From Black Box to Glass Box: A Practical Review of Explainable Artificial Intelligence (XAI) 可解释性 2023 Lightweight but Not Easy: Side-channel Analysis of the Ascon Authenticated Cipher on a 32-bit Microcontroller 后量子密码 2023 Don’t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking (TCHES) 方案感知建模 2023 2024年 论文题目 笔记链接 类别 公开年份 Creating from Noise: Trace Generations Using Diffusion Model for Side-Channel Attack 扩散模型 2024 EstraNet: An Efficient Shift-Invariant Transformer Network for Side-Channel Analysis Transformer网络 2024 UNIDLE: A Unified Framework for Deep Learning-based Side-channel Analysis 统一框架 2024 Design of Deep Learning Techniques for Side-Channel Attacks on Masked 128-bit AES Implementations 掩码防护 2024 Domain-Adaptive Power Profiling Analysis Strategy for the Metaverse 元域应用 2024 2025年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Side-channel Analysis Trends and Challenges 系统综述 2025 基于深度学习的侧信道分析综述 中文综述 2025 Machine Learning and Side-Channel Attacks on Post-Quantum Cryptography 后量子密码 2025 LeakDiT: Diffusion Transformers for Trace-Augmented Side-Channel Analysis 扩散Transformer 2025 Perceived Information Revisited II: Information-Theoretical Analysis of Deep-Learning Based Side-Channel Attacks 信息论分析 2025 Multi-byte side-channel attacks on chaotic block cipher: Autoencoder-based feature selection and CNN-Transformer collaborative attack framework 混沌密码 2025 FL-DPCSA: Federated learning with differential privacy for cache side-channel attack detection in edge-based smart grids 联邦学习 2025 Striving for understanding: Deconstructing neural networks in side-channel analysis 可解释性 2025 LD-PA: Distilling Univariate Leakage for Deep Learning-Based Profiling Attacks 泄漏蒸馏 2025 Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis 跨设备泛化 2025 Optimal Dimensionality Reduction using Conditional Variational AutoEncoder 变分自编码器 2025">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="article">
     <meta property="article:published_time" content="2026-03-12T14:31:11+08:00">
-    <meta property="article:modified_time" content="2026-03-12T14:31:28+08:00">
+    <meta property="article:modified_time" content="2026-03-20T14:46:16+08:00">
 
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Sca Doc">
+  <meta name="twitter:title" content="基于深度学习的侧信道分析指北">
+  <meta name="twitter:description" content="Learn to Start Roughly.
+本文将侧信道分析工作按应用场景划分为：面向高噪声场景的降噪方法、特征提取方法、
+经典与早期工作 (1999-2018) 论文题目 笔记链接 类别 公开年份 Differential Power Analysis- - 传家宝 1999 Towards sound approaches to counteract power-analysis attacks 传家宝 1999 Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems 传家宝 2001 Template Attacks 模板攻击 2003 A machine learning approach against a masked AES 机器学习 2014 Side-channel analysis and machine learning: A practical perspective 机器学习 2017 Applying Horizontal Clustering Side-Channel Attacks on Embedded ECC Implementations 聚类 2018 Breaking Cryptographic Implementations Using Deep Learning Techniques 模型构造 2016 Convolutional neural networks with data augmentation against jitter-based countermeasures - profiling attacks without pre-processing. 特征工程 2017 Leakage Detection with the x2-Test 泄漏检测 2018 2020年 论文题目 笔记链接 类别 公开年份 On What to Learn: Train or Adapt a Deeply Learned Profile? 迁移学习 2020 A Comprehensive Study of Deep Learning for Side-Channel Analysis 综合研究 2020 On the Influence of Optimizers in Deep Learning-Based Side-Channel Analysis 优化器研究 2020 Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Revisiting a Methodology for Efficient CNN Architectures in Profiling Attacks baseline 2020 Deep Learning based Side-Channel Attack: a New Profiling Methodology based on Multi-Label Classification 多标签分类 2020 SCARL: Side-Channel Analysis with Reinforcement Learning on the Ascon Authenticated Cipher 强化学习 2020 2021年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Physical Side-channel Analysis 系统综述 2021 Autoencoder Assist: An Efficient Profiling Attack on High-dimensional Datasets 自编码器 2021 Pay Attention to Raw Traces: A Deep Learning Architecture for End-to-End Profiling Attacks 端到端架构 2021 Whispering MLaaS: Exploiting Timing Channels to Compromise User Privacy in Deep Neural Networks 时序侧信道 2021 2022年 论文题目 笔记链接 类别 公开年份 Don’t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking 方案感知建模 2022 Exploring Feature Selection Scenarios for Deep Learning-based Side-Channel Analysis 特征选择 2022 Model design and parameter optimization of CNN for side-channel cryptanalysis CNN优化 2022 2023年 论文题目 笔记链接 类别 公开年份 LightSCA: Lightweight Side-Channel Attack via Discrete Cosine Transform and Residual Networks 轻量化模型 2023 Portability profiled power analysis based on deep domain adaptation 域适应 2023 From Black Box to Glass Box: A Practical Review of Explainable Artificial Intelligence (XAI) 可解释性 2023 Lightweight but Not Easy: Side-channel Analysis of the Ascon Authenticated Cipher on a 32-bit Microcontroller 后量子密码 2023 Don’t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking (TCHES) 方案感知建模 2023 2024年 论文题目 笔记链接 类别 公开年份 Creating from Noise: Trace Generations Using Diffusion Model for Side-Channel Attack 扩散模型 2024 EstraNet: An Efficient Shift-Invariant Transformer Network for Side-Channel Analysis Transformer网络 2024 UNIDLE: A Unified Framework for Deep Learning-based Side-channel Analysis 统一框架 2024 Design of Deep Learning Techniques for Side-Channel Attacks on Masked 128-bit AES Implementations 掩码防护 2024 Domain-Adaptive Power Profiling Analysis Strategy for the Metaverse 元域应用 2024 2025年 论文题目 笔记链接 类别 公开年份 SoK: Deep Learning-based Side-channel Analysis Trends and Challenges 系统综述 2025 基于深度学习的侧信道分析综述 中文综述 2025 Machine Learning and Side-Channel Attacks on Post-Quantum Cryptography 后量子密码 2025 LeakDiT: Diffusion Transformers for Trace-Augmented Side-Channel Analysis 扩散Transformer 2025 Perceived Information Revisited II: Information-Theoretical Analysis of Deep-Learning Based Side-Channel Attacks 信息论分析 2025 Multi-byte side-channel attacks on chaotic block cipher: Autoencoder-based feature selection and CNN-Transformer collaborative attack framework 混沌密码 2025 FL-DPCSA: Federated learning with differential privacy for cache side-channel attack detection in edge-based smart grids 联邦学习 2025 Striving for understanding: Deconstructing neural networks in side-channel analysis 可解释性 2025 LD-PA: Distilling Univariate Leakage for Deep Learning-Based Profiling Attacks 泄漏蒸馏 2025 Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis 跨设备泛化 2025 Optimal Dimensionality Reduction using Conditional Variational AutoEncoder 变分自编码器 2025">
 <meta name="application-name" content="FixIt">
 <meta name="apple-mobile-web-app-title" content="FixIt"><meta name="theme-color" data-light="#f8f8f8" data-dark="#252627" content="#f8f8f8"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="http://localhost:1313/sca-doc/" title="Sca Doc - M0nk3y" /><link rel="prev" type="text/html" href="http://localhost:1313/aboutme/" title="Aboutme" /><link rel="next" type="text/html" href="http://localhost:1313/posts/b203b87/" title="文献阅读笔记-Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis" /><link rel="alternate" type="text/markdown" href="http://localhost:1313/sca-doc/index.md" title="Sca Doc - M0nk3y"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="http://www.i4mhmh.cn/sca-doc/" title="基于深度学习的侧信道分析指北 - M0nk3y" /><link rel="prev" type="text/html" href="http://www.i4mhmh.cn/aboutme/" title="About Me" /><link rel="next" type="text/html" href="http://www.i4mhmh.cn/posts/b203b87/" title="文献阅读笔记-Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis" /><link rel="alternate" type="text/markdown" href="http://www.i4mhmh.cn/sca-doc/index.md" title="基于深度学习的侧信道分析指北 - M0nk3y"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="/lib/fontawesome-free/all.min.css"></noscript><link rel="preload" href="/lib/animate/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="/lib/animate/animate.min.css"></noscript><script type="application/ld+json">
   {
     "@context": "http://schema.org",
     "@type": "BlogPosting",
-    "headline": "Sca Doc",
+    "headline": "基于深度学习的侧信道分析指北",
     "inLanguage": "zh-CN",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http:\/\/localhost:1313\/sca-doc\/"
-    },"genre": "page","wordcount":  0 ,
-    "url": "http:\/\/localhost:1313\/sca-doc\/","datePublished": "2026-03-12T14:31:11+08:00","dateModified": "2026-03-12T14:31:28+08:00","license": "M0nk3y","publisher": {
+      "@id": "http:\/\/www.i4mhmh.cn\/sca-doc\/"
+    },"genre": "page","wordcount":  872 ,
+    "url": "http:\/\/www.i4mhmh.cn\/sca-doc\/","datePublished": "2026-03-12T14:31:11+08:00","dateModified": "2026-03-20T14:46:16+08:00","license": "M0nk3y","publisher": {
       "@type": "Organization",
       "name": ""},"author": {
         "@type": "Person",
@@ -47,7 +59,7 @@
       <a href="/" title="M0nk3y"><span class="header-title-text">M0nk3y: Everything is fake, Except SCA！</span></a><span class="header-subtitle"></span></div>
     <nav>
       <ul class="menu"><li class="menu-item active">
-              <a class="menu-link" href="/sca-doc/"><i class="fa-solid fa-microchip fa-sm" aria-hidden="true"></i> SCA</a></li><li class="menu-item">
+              <a class="menu-link" href="/sca-doc/" title="基于深度学习的侧信道分析指北"><i class="fa-solid fa-microchip fa-sm" aria-hidden="true"></i> DL-SCA</a></li><li class="menu-item">
               <a class="menu-link" href="/archives/"><i class="fa-solid fa-archive fa-sm" aria-hidden="true"></i> 归档</a></li><li class="menu-item">
               <a class="menu-link" href="/categories/"><i class="fa-solid fa-folder-tree fa-sm" aria-hidden="true"></i> 分类</a></li><li class="menu-item">
               <a class="menu-link" href="/tags/"><i class="fa-solid fa-tags fa-sm" aria-hidden="true"></i> 标签</a></li><li class="menu-item">
@@ -92,7 +104,7 @@
             <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
               取消
             </a>
-          </li><li class="menu-item active"><a class="menu-link" href="/sca-doc/"><i class="fa-solid fa-microchip fa-sm" aria-hidden="true"></i> SCA</a></li><li class="menu-item"><a class="menu-link" href="/archives/"><i class="fa-solid fa-archive fa-sm" aria-hidden="true"></i> 归档</a></li><li class="menu-item"><a class="menu-link" href="/categories/"><i class="fa-solid fa-folder-tree fa-sm" aria-hidden="true"></i> 分类</a></li><li class="menu-item"><a class="menu-link" href="/tags/"><i class="fa-solid fa-tags fa-sm" aria-hidden="true"></i> 标签</a></li><li class="menu-item"><a class="menu-link" href="/aboutme/" title="aboutme"><i class="fa-regular fa-face-meh-blank fa-sm" aria-hidden="true"></i> 关于我</a></li><li class="menu-item menu-system"></li>
+          </li><li class="menu-item active"><a class="menu-link" href="/sca-doc/" title="基于深度学习的侧信道分析指北"><i class="fa-solid fa-microchip fa-sm" aria-hidden="true"></i> DL-SCA</a></li><li class="menu-item"><a class="menu-link" href="/archives/"><i class="fa-solid fa-archive fa-sm" aria-hidden="true"></i> 归档</a></li><li class="menu-item"><a class="menu-link" href="/categories/"><i class="fa-solid fa-folder-tree fa-sm" aria-hidden="true"></i> 分类</a></li><li class="menu-item"><a class="menu-link" href="/tags/"><i class="fa-solid fa-tags fa-sm" aria-hidden="true"></i> 标签</a></li><li class="menu-item"><a class="menu-link" href="/aboutme/" title="aboutme"><i class="fa-regular fa-face-meh-blank fa-sm" aria-hidden="true"></i> 关于我</a></li><li class="menu-item menu-system"></li>
       </ul>
     </nav>
   </div>
@@ -102,7 +114,399 @@
   <div class="search-dropdown mobile">
     <div id="search-dropdown-mobile"></div>
   </div><main class="fi-container"><article class="page single special">
-    <div class="header"><h1 class="single-title animate__animated animate__pulse animate__faster">Sca Doc</h1></div><div class="content" id="content"></div></article></main><footer class="footer">
+    <div class="header"><h1 class="single-title animate__animated animate__pulse animate__faster">基于深度学习的侧信道分析指北</h1></div><div class="content" id="content"><blockquote class="blockquote-center"><p><em>Learn to Start Roughly.</em></p>
+</blockquote>
+<p>本文将侧信道分析工作按应用场景划分为：面向高噪声场景的降噪方法、特征提取方法、</p>
+<h2 class="heading-element" id="经典与早期工作-1999-2018"><span>经典与早期工作 (1999-2018)</span>
+  <a href="#%e7%bb%8f%e5%85%b8%e4%b8%8e%e6%97%a9%e6%9c%9f%e5%b7%a5%e4%bd%9c-1999-2018" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Differential Power Analysis-</td>
+            <td>-</td>
+            <td>传家宝</td>
+            <td>1999</td>
+        </tr>
+        <tr>
+            <td>Towards sound approaches to counteract power-analysis attacks</td>
+            <td></td>
+            <td>传家宝</td>
+            <td>1999</td>
+        </tr>
+        <tr>
+            <td>Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems</td>
+            <td></td>
+            <td>传家宝</td>
+            <td>2001</td>
+        </tr>
+        <tr>
+            <td>Template Attacks</td>
+            <td></td>
+            <td>模板攻击</td>
+            <td>2003</td>
+        </tr>
+        <tr>
+            <td>A machine learning approach against a masked AES</td>
+            <td></td>
+            <td>机器学习</td>
+            <td>2014</td>
+        </tr>
+        <tr>
+            <td>Side-channel analysis and machine learning: A practical perspective</td>
+            <td></td>
+            <td>机器学习</td>
+            <td>2017</td>
+        </tr>
+        <tr>
+            <td>Applying Horizontal Clustering Side-Channel Attacks on Embedded ECC Implementations</td>
+            <td></td>
+            <td>聚类</td>
+            <td>2018</td>
+        </tr>
+        <tr>
+            <td>Breaking Cryptographic Implementations Using Deep Learning Techniques</td>
+            <td></td>
+            <td>模型构造</td>
+            <td>2016</td>
+        </tr>
+        <tr>
+            <td>Convolutional neural networks with data augmentation against jitter-based countermeasures - profiling attacks without pre-processing.</td>
+            <td></td>
+            <td>特征工程</td>
+            <td>2017</td>
+        </tr>
+        <tr>
+            <td>Leakage Detection with the x2-Test</td>
+            <td></td>
+            <td>泄漏检测</td>
+            <td>2018</td>
+        </tr>
+    </tbody>
+  </table>
+</div><h2 class="heading-element" id="2020年"><span>2020年</span>
+  <a href="#2020%e5%b9%b4" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>On What to Learn: Train or Adapt a Deeply Learned Profile?</td>
+            <td></td>
+            <td>迁移学习</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>A Comprehensive Study of Deep Learning for Side-Channel Analysis</td>
+            <td></td>
+            <td>综合研究</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>On the Influence of Optimizers in Deep Learning-Based Side-Channel Analysis</td>
+            <td></td>
+            <td>优化器研究</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>Methodology for Efficient CNN Architectures in Profiling Attacks</td>
+            <td></td>
+            <td>baseline</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>Revisiting a Methodology for Efficient CNN Architectures in Profiling Attacks</td>
+            <td></td>
+            <td>baseline</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>Deep Learning based Side-Channel Attack: a New Profiling Methodology based on Multi-Label Classification</td>
+            <td></td>
+            <td>多标签分类</td>
+            <td>2020</td>
+        </tr>
+        <tr>
+            <td>SCARL: Side-Channel Analysis with Reinforcement Learning on the Ascon Authenticated Cipher</td>
+            <td></td>
+            <td>强化学习</td>
+            <td>2020</td>
+        </tr>
+    </tbody>
+  </table>
+</div><h2 class="heading-element" id="2021年"><span>2021年</span>
+  <a href="#2021%e5%b9%b4" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SoK: Deep Learning-based Physical Side-channel Analysis</td>
+            <td></td>
+            <td>系统综述</td>
+            <td>2021</td>
+        </tr>
+        <tr>
+            <td>Autoencoder Assist: An Efficient Profiling Attack on High-dimensional Datasets</td>
+            <td></td>
+            <td>自编码器</td>
+            <td>2021</td>
+        </tr>
+        <tr>
+            <td>Pay Attention to Raw Traces: A Deep Learning Architecture for End-to-End Profiling Attacks</td>
+            <td></td>
+            <td>端到端架构</td>
+            <td>2021</td>
+        </tr>
+        <tr>
+            <td>Whispering MLaaS: Exploiting Timing Channels to Compromise User Privacy in Deep Neural Networks</td>
+            <td></td>
+            <td>时序侧信道</td>
+            <td>2021</td>
+        </tr>
+    </tbody>
+  </table>
+</div><h2 class="heading-element" id="2022年"><span>2022年</span>
+  <a href="#2022%e5%b9%b4" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Don&rsquo;t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking</td>
+            <td></td>
+            <td>方案感知建模</td>
+            <td>2022</td>
+        </tr>
+        <tr>
+            <td>Exploring Feature Selection Scenarios for Deep Learning-based Side-Channel Analysis</td>
+            <td></td>
+            <td>特征选择</td>
+            <td>2022</td>
+        </tr>
+        <tr>
+            <td>Model design and parameter optimization of CNN for side-channel cryptanalysis</td>
+            <td></td>
+            <td>CNN优化</td>
+            <td>2022</td>
+        </tr>
+    </tbody>
+  </table>
+</div><h2 class="heading-element" id="2023年"><span>2023年</span>
+  <a href="#2023%e5%b9%b4" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>LightSCA: Lightweight Side-Channel Attack via Discrete Cosine Transform and Residual Networks</td>
+            <td></td>
+            <td>轻量化模型</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Portability profiled power analysis based on deep domain adaptation</td>
+            <td></td>
+            <td>域适应</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>From Black Box to Glass Box: A Practical Review of Explainable Artificial Intelligence (XAI)</td>
+            <td></td>
+            <td>可解释性</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Lightweight but Not Easy: Side-channel Analysis of the Ascon Authenticated Cipher on a 32-bit Microcontroller</td>
+            <td></td>
+            <td>后量子密码</td>
+            <td>2023</td>
+        </tr>
+        <tr>
+            <td>Don&rsquo;t Learn What You Already Know: Scheme-Aware Modeling for Profiling Side-Channel Analysis against Masking (TCHES)</td>
+            <td></td>
+            <td>方案感知建模</td>
+            <td>2023</td>
+        </tr>
+    </tbody>
+  </table>
+</div><h2 class="heading-element" id="2024年"><span>2024年</span>
+  <a href="#2024%e5%b9%b4" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Creating from Noise: Trace Generations Using Diffusion Model for Side-Channel Attack</td>
+            <td></td>
+            <td>扩散模型</td>
+            <td>2024</td>
+        </tr>
+        <tr>
+            <td>EstraNet: An Efficient Shift-Invariant Transformer Network for Side-Channel Analysis</td>
+            <td></td>
+            <td>Transformer网络</td>
+            <td>2024</td>
+        </tr>
+        <tr>
+            <td>UNIDLE: A Unified Framework for Deep Learning-based Side-channel Analysis</td>
+            <td></td>
+            <td>统一框架</td>
+            <td>2024</td>
+        </tr>
+        <tr>
+            <td>Design of Deep Learning Techniques for Side-Channel Attacks on Masked 128-bit AES Implementations</td>
+            <td></td>
+            <td>掩码防护</td>
+            <td>2024</td>
+        </tr>
+        <tr>
+            <td>Domain-Adaptive Power Profiling Analysis Strategy for the Metaverse</td>
+            <td></td>
+            <td>元域应用</td>
+            <td>2024</td>
+        </tr>
+    </tbody>
+  </table>
+</div><h2 class="heading-element" id="2025年"><span>2025年</span>
+  <a href="#2025%e5%b9%b4" class="heading-mark">
+    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
+  </a>
+</h2><div class="table-wrapper">
+  <table>
+    <thead>
+        <tr>
+            <th>论文题目</th>
+            <th>笔记链接</th>
+            <th>类别</th>
+            <th>公开年份</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SoK: Deep Learning-based Side-channel Analysis Trends and Challenges</td>
+            <td></td>
+            <td>系统综述</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>基于深度学习的侧信道分析综述</td>
+            <td></td>
+            <td>中文综述</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Machine Learning and Side-Channel Attacks on Post-Quantum Cryptography</td>
+            <td></td>
+            <td>后量子密码</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>LeakDiT: Diffusion Transformers for Trace-Augmented Side-Channel Analysis</td>
+            <td></td>
+            <td>扩散Transformer</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Perceived Information Revisited II: Information-Theoretical Analysis of Deep-Learning Based Side-Channel Attacks</td>
+            <td></td>
+            <td>信息论分析</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Multi-byte side-channel attacks on chaotic block cipher: Autoencoder-based feature selection and CNN-Transformer collaborative attack framework</td>
+            <td></td>
+            <td>混沌密码</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>FL-DPCSA: Federated learning with differential privacy for cache side-channel attack detection in edge-based smart grids</td>
+            <td></td>
+            <td>联邦学习</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Striving for understanding: Deconstructing neural networks in side-channel analysis</td>
+            <td></td>
+            <td>可解释性</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>LD-PA: Distilling Univariate Leakage for Deep Learning-Based Profiling Attacks</td>
+            <td></td>
+            <td>泄漏蒸馏</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis</td>
+            <td></td>
+            <td>跨设备泛化</td>
+            <td>2025</td>
+        </tr>
+        <tr>
+            <td>Optimal Dimensionality Reduction using Conditional Variational AutoEncoder</td>
+            <td></td>
+            <td>变分自编码器</td>
+            <td>2025</td>
+        </tr>
+    </tbody>
+  </table>
+</div></div></article></main><footer class="footer">
     <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.157.0"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.3"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
         </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright" aria-hidden="true"></i>
             <span itemprop="copyrightYear">2022 - 2026</span><span class="author" itemprop="copyrightHolder">
@@ -112,5 +516,5 @@
   </footer></div><div class="widgets"><div class="fixed-buttons"><div class="fixed-button back-to-top animate__faster d-none" role="button" aria-label="回到顶部"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></div></div><div id="mask"></div><div class="reading-progress-bar" style="left: 0;top: 0;"></div><noscript>
     <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
   </noscript>
-</div><link rel="stylesheet" href="/lib/cookieconsent/cookieconsent.min.css"><link rel="stylesheet" href="/lib/pace/themes/blue/pace-theme-minimal.css"><script src="/lib/autocomplete/autocomplete.min.js" defer></script><script src="/lib/fuse/fuse.min.js" defer></script><script src="/lib/cookieconsent/cookieconsent.min.js" defer></script><script src="/lib/pangu/pangu.min.js" defer></script><script src="/lib/pace/pace.min.js" async defer></script><script src="/js/config/02b2953a89993ef8b8281d8608c38d7c.js" defer></script><script src="/js/theme.min.js" defer></script></body>
+</div><link rel="stylesheet" href="/lib/cookieconsent/cookieconsent.min.css"><link rel="stylesheet" href="/lib/pace/themes/blue/pace-theme-minimal.css"><script src="/lib/autocomplete/autocomplete.min.js" defer></script><script src="/lib/fuse/fuse.min.js" defer></script><script src="/lib/cookieconsent/cookieconsent.min.js" defer></script><script src="/lib/pangu/pangu.min.js" defer></script><script src="https://vercount.one/js" async defer></script><script src="/lib/pace/pace.min.js" async defer></script><script src="/js/config/02b2953a89993ef8b8281d8608c38d7c.js" defer></script><script src="/js/theme.min.js" defer></script></body>
 </html>

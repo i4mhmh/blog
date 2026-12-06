@@ -13,7 +13,7 @@
 # website title
 title = "M0nk3y"
 # Hostname (and path) to the root
-baseURL = "http://www.i4mhmh.cn/"
+baseURL = "https://www.i4mhmh.cn/"
 # theme list
 theme = ["FixIt"] # enable in your site config file
 # determines default content language ["en", "zh-cn", "fr", "pl", ...]
@@ -120,13 +120,13 @@ weight = 4
 icon = "fa-solid fa-tags"
 
 [[menus.main]]
-identifier = "sca"
+identifier = "DL-SCA"
 parent = ""
 pre = ""
 post = ""
-name = "SCA"
+name = "DL-SCA"
 url = "/sca-doc/"
-title = ""
+title = "基于深度学习的侧信道分析指北"
 weight = 1
 
 [menus.main.params]
