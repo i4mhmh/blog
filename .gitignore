@@ -7,3 +7,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Hugo 构建产物（由 EdgeOne 云端构建，不再入库）
+/public/
+/assets/jsconfig.json
