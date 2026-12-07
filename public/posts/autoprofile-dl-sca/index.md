@@ -189,5 +189,5 @@ AutoProfile 在所有 8 个数据集上均优于 6 个 SOTA 方法，**平均性
 ---
 
 > 作者: [M0nk3y](https://github.com/i4mhmh)  
-> URL: http://www.i4mhmh.cn/posts/autoprofile-dl-sca/  
+> URL: http://localhost:1313/posts/autoprofile-dl-sca/  
 

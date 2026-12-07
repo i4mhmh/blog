@@ -138,19 +138,9 @@ events:
     content: IOT-J 修完提交
   - timestamp: 2026-09-07
     content: 第三篇论文已出实验结果
+  - timestamp: 2026-11-07
+    content: IOT-J Accept🎇
 ```
-
-🐶
-
-```timeline {animation=true}
-events:
-  - timestamp: 2026-09-15
-    content: IOTJ Under Review
-  - timestamp: 2026-09-18
-    content: IOTJ Under review
-```
-
-
 
 
 

@@ -97,4 +97,4 @@ Disallow: /
 User-agent: ClaudeBot
 Disallow: /
 
-Sitemap: http://www.i4mhmh.cn/sitemap.xml
+Sitemap: http://localhost:1313/sitemap.xml

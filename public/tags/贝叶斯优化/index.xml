@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>贝叶斯优化 - 标签 - M0nk3y</title>
-    <link>http://www.i4mhmh.cn/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E4%BC%98%E5%8C%96/</link>
+    <link>http://localhost:1313/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E4%BC%98%E5%8C%96/</link>
     <description>M0nk3y</description>
-    <generator>Hugo 0.157.0 &amp; FixIt v0.4.3</generator>
+    <generator>Hugo 0.171.1 &amp; FixIt v0.4.3</generator>
     <language>zh-CN</language>
     <managingEditor>i4mhmh@outlook.com (M0nk3y)</managingEditor>
     <webMaster>i4mhmh@outlook.com (M0nk3y)</webMaster>
     <copyright>M0nk3y</copyright>
-    <lastBuildDate>Fri, 22 May 2026 21:01:48 +0800</lastBuildDate>
-    <atom:link href="http://www.i4mhmh.cn/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E4%BC%98%E5%8C%96/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 20:44:44 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E8%B4%9D%E5%8F%B6%E6%96%AF%E4%BC%98%E5%8C%96/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>文献阅读笔记-AutoProfile Automated Profiling in Deep Learning-Based Side-Channel Analysis</title>
-      <link>http://www.i4mhmh.cn/posts/autoprofile-dl-sca/</link>
+      <link>http://localhost:1313/posts/autoprofile-dl-sca/</link>
       <pubDate>Fri, 22 May 2026 12:40:00 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://www.i4mhmh.cn/posts/autoprofile-dl-sca/</guid>
-      <category domain="http://www.i4mhmh.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <guid>http://localhost:1313/posts/autoprofile-dl-sca/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
       <description>文献阅读笔记-AutoProfile Automated Profiling in Deep Learning-Based Side-Channel Analysis</description>
     </item>
   </channel>

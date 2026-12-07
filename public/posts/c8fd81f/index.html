@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html itemscope itemtype="http://schema.org/WebPage" lang="zh-CN">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
     <meta name="robots" content="noodp" />
     <title>对PRESENT算法的侧信道分析全流程 - M0nk3y</title><meta name="author" content="M0nk3y">
 <meta name="description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。
 "><meta name="keywords" content='侧信道分析实战'>
-  <meta itemprop="name" content="对PRESENT算法的侧信道分析全流程">
-  <meta itemprop="description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。">
-  <meta itemprop="datePublished" content="2026-08-17T20:52:46+08:00">
-  <meta itemprop="dateModified" content="2026-09-11T22:11:03+08:00">
-  <meta itemprop="wordCount" content="1808">
-  <meta itemprop="keywords" content="侧信道分析实战"><meta property="og:url" content="http://www.i4mhmh.cn/posts/c8fd81f/">
-  <meta property="og:site_name" content="M0nk3y">
-  <meta property="og:title" content="对PRESENT算法的侧信道分析全流程">
-  <meta property="og:description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2026-08-17T20:52:46+08:00">
-    <meta property="article:modified_time" content="2026-09-11T22:11:03+08:00">
-    <meta property="article:tag" content="侧信道分析实战">
+	<meta itemprop="name" content="对PRESENT算法的侧信道分析全流程">
+	<meta itemprop="description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。">
+	<meta itemprop="datePublished" content="2026-08-17T20:52:46+08:00">
+	<meta itemprop="dateModified" content="2026-12-06T20:44:44+08:00">
+	<meta itemprop="wordCount" content="1808">
+	<meta itemprop="keywords" content="侧信道分析实战"><meta property="og:url" content="http://localhost:1313/posts/c8fd81f/">
+	<meta property="og:site_name" content="M0nk3y">
+	<meta property="og:title" content="对PRESENT算法的侧信道分析全流程">
+	<meta property="og:description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。">
+	<meta property="og:locale" content="zh_CN">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-08-17T20:52:46+08:00">
+		<meta property="article:modified_time" content="2026-12-06T20:44:44+08:00">
+		<meta property="article:tag" content="侧信道分析实战">
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="对PRESENT算法的侧信道分析全流程">
-  <meta name="twitter:description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="对PRESENT算法的侧信道分析全流程">
+	<meta name="twitter:description" content="IOTJ的论文返修了，审稿人要求补一个对其他加密算法攻击的实验，以此来证明泛化性。实验跑完了，必须记录一下水一期。">
 <meta name="application-name" content="FixIt">
 <meta name="apple-mobile-web-app-title" content="FixIt"><meta name="theme-color" data-light="#f8f8f8" data-dark="#252627" content="#f8f8f8"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="http://www.i4mhmh.cn/posts/c8fd81f/" title="对PRESENT算法的侧信道分析全流程 - M0nk3y" /><link rel="prev" type="text/html" href="http://www.i4mhmh.cn/posts/c2151a7/" title="文献阅读笔记-Scoring the predictions: a way to improve  profiling side-channel attacks" /><link rel="next" type="text/html" href="http://www.i4mhmh.cn/posts/e1eadf7/" title="Cortex-M学习笔记" /><link rel="alternate" type="text/markdown" href="http://www.i4mhmh.cn/posts/c8fd81f/index.md" title="对PRESENT算法的侧信道分析全流程 - M0nk3y"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="http://localhost:1313/posts/c8fd81f/" title="对PRESENT算法的侧信道分析全流程 - M0nk3y" /><link rel="prev" type="text/html" href="http://localhost:1313/posts/c2151a7/" title="文献阅读笔记-Scoring the predictions: a way to improve  profiling side-channel attacks" /><link rel="next" type="text/html" href="http://localhost:1313/posts/e1eadf7/" title="Cortex-M学习笔记" /><link rel="alternate" type="text/markdown" href="http://localhost:1313/posts/c8fd81f/index.md" title="对PRESENT算法的侧信道分析全流程 - M0nk3y"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="/lib/fontawesome-free/all.min.css"></noscript><link rel="preload" href="/lib/animate/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="/lib/animate/animate.min.css"></noscript><script type="application/ld+json">
   {
@@ -39,9 +39,9 @@
     "inLanguage": "zh-CN",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "http:\/\/www.i4mhmh.cn\/posts\/c8fd81f\/"
+      "@id": "http:\/\/localhost:1313\/posts\/c8fd81f\/"
     },"genre": "posts","keywords": "侧信道分析实战","wordcount":  1808 ,
-    "url": "http:\/\/www.i4mhmh.cn\/posts\/c8fd81f\/","datePublished": "2026-08-17T20:52:46+08:00","dateModified": "2026-09-11T22:11:03+08:00","license": "M0nk3y","publisher": {
+    "url": "http:\/\/localhost:1313\/posts\/c8fd81f\/","datePublished": "2026-08-17T20:52:46+08:00","dateModified": "2026-12-06T20:44:44+08:00","license": "M0nk3y","publisher": {
       "@type": "Organization",
       "name": ""},"author": {
         "@type": "Person",
@@ -114,8 +114,7 @@
   <article class="page single">
     <div class="header"><h1 class="single-title animate__animated animate__flipInX"><span>对PRESENT算法的侧信道分析全流程</span>
       </h1></div><div class="post-meta">
-      <div class="post-meta-line"><span class="post-author"><a href="https://github.com/i4mhmh" title="作者" target="_blank" rel="external nofollow noopener noreferrer author" class="author"><img class="avatar" src='/images/avatar.jpg' alt="M0nk3y" height="16" width="16">&nbsp;M0nk3y</a></span><span class="post-included-in">&nbsp;收录于 <a href="/categories/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/" class="post-category" title="分类 - 基于深度学习的侧信道分析"><i class="fa-regular fa-folder" aria-hidden="true"></i> 基于深度学习的侧信道分析</a></span></div><div class="post-meta-line"><span title="发布于 2026-08-17 20:52:46"><i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i><time datetime="2026-08-17">2026-08-17</time></span>&nbsp;<span title="更新于 2026-09-11 22:11:03"><i class="fa-regular fa-calendar-check me-1" aria-hidden="true"></i><time datetime="2026-09-11">2026-09-11</time></span>&nbsp;<span title="1808 字"><i class="fa-solid fa-pencil-alt me-1" aria-hidden="true"></i>约 1900 字</span>&nbsp;<span><i class="fa-regular fa-clock me-1" aria-hidden="true"></i>预计阅读 4 分钟</span>&nbsp;<span id="busuanzi_container_page_pv" class="busuanzi_visitors comment-visitors" data-flag-title="对PRESENT算法的侧信道分析全流程"><i class="fa-regular fa-eye me-1" aria-hidden="true"></i><span id="busuanzi_value_page_pv">-</span>&nbsp;次阅读
-          </span>&nbsp;</div>
+      <div class="post-meta-line"><span class="post-author"><a href="https://github.com/i4mhmh" title="作者" target="_blank" rel="external nofollow noopener noreferrer author" class="author"><img class="avatar" src='/images/avatar.jpg' alt="M0nk3y" height="16" width="16">&nbsp;M0nk3y</a></span><span class="post-included-in">&nbsp;收录于 <a href="/categories/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/" class="post-category" title="分类 - 基于深度学习的侧信道分析"><i class="fa-regular fa-folder" aria-hidden="true"></i> 基于深度学习的侧信道分析</a></span></div><div class="post-meta-line"><span title="发布于 2026-08-17 20:52:46"><i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i><time datetime="2026-08-17">2026-08-17</time></span>&nbsp;<span title="更新于 2026-12-06 20:44:44"><i class="fa-regular fa-calendar-check me-1" aria-hidden="true"></i><time datetime="2026-12-06">2026-12-06</time></span>&nbsp;<span title="1808 字"><i class="fa-solid fa-pencil-alt me-1" aria-hidden="true"></i>约 1900 字</span>&nbsp;<span><i class="fa-regular fa-clock me-1" aria-hidden="true"></i>预计阅读 4 分钟</span>&nbsp;</div>
     </div><div class="details toc" id="toc-static" data-kept="false">
         <div class="details-summary toc-title">
           <span>目录</span>
@@ -160,15 +159,15 @@
   <a href="#%e8%bd%ae%e5%87%bd%e6%95%b0%e6%a0%b8%e5%bf%83%e5%8f%98%e6%8d%a2%e6%b5%81%e7%a8%8b" class="heading-mark">
     <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
   </a>
-</h3><p>PRESENT 的轮函数由三个顺序执行的操作构成：addRoundKey、sBoxLayer 与 pLayer。在每轮开始时，当前 64 位的中间状态首先与 64 位的轮密钥 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">K_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 进行按位异或（addRoundKey）。</p>
-<p>随后进入非线性代换层（sBoxLayer），64 位状态被均分为 16 个 4 位半字节（nibble），每个半字节并行通过同一个精心优化的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> S 盒进行非线性替换。由于 4-bit S 盒的硬件布图开销远小于 AES 的 8-bit S 盒，这一步大幅削减了门电路面积，同时该 S 盒严格满足差分均匀度与线性逼近偏差的理论上界。轮函数的最后一步是线性置换层，它将 64 个比特按照固定的单比特置换规则重新分散到下一个轮次的状态中。</p>
+</h3><p>PRESENT 的轮函数由三个顺序执行的操作构成：addRoundKey、sBoxLayer 与 pLayer。在每轮开始时，当前 64 位的中间状态首先与 64 位的轮密钥 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">K_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0715em;">K</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0715em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 进行按位异或（addRoundKey）。</p>
+<p>随后进入非线性代换层（sBoxLayer），64 位状态被均分为 16 个 4 位半字节（nibble），每个半字节并行通过同一个精心优化的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> S 盒进行非线性替换。由于 4-bit S 盒的硬件布图开销远小于 AES 的 8-bit S 盒，这一步大幅削减了门电路面积，同时该 S 盒严格满足差分均匀度与线性逼近偏差的理论上界。轮函数的最后一步是线性置换层，它将 64 个比特按照固定的单比特置换规则重新分散到下一个轮次的状态中。</p>
 <p>由于位级置换在 ASIC 或 FPGA 实现中仅表现为底层金属导线的物理交叉连接，不需要任何额外的逻辑门或时钟周期延迟，因此它将硬件开销完全转移到了布线层，实现了零面积成本的扩散效果。</p>
 <h3 class="heading-element" id="present-80-bit版本密钥编排机制"><span>PRESENT-80-BIT版本密钥编排机制</span>
   <a href="#present-80-bit%e7%89%88%e6%9c%ac%e5%af%86%e9%92%a5%e7%bc%96%e6%8e%92%e6%9c%ba%e5%88%b6" class="heading-mark">
     <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
   </a>
 </h3><p>在 PRESENT-80 规格中，算法依赖一个 80 位的内部状态寄存器来实现动态密钥派生。初始时，用户输入的 80 位主密钥直接加载到该寄存器中；在每一轮加密开始时，直接截取寄存器最高处的 64 位作为当前轮次的有效轮密钥。</p>
-<p>为了生成下一轮所需的子密钥，密钥寄存器依次经历三个关键步骤的演化：首先，整个 80 位状态执行循环左移 61 位的操作，实现比特位的高效洗牌；其次，对循环移位后位于最高位的 4 个比特（即寄存器的最高半字节）施加与加密轮函数完全相同的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> S 盒进行非线性代换，防止攻击者利用滑动攻击（Slide Attack）或相关密钥攻击建立线性的轮间密钥依赖；最后，将一个随轮次单调递增的 5 位轮计数器（round_counter）异或到密钥寄存器的特定中间位上以打破轮间对称性。整个密钥扩展过程硬件结构极度轻巧，只需少量的触发器、一个单 S 盒及若干异或门即可维持流式供给。</p>
+<p>为了生成下一轮所需的子密钥，密钥寄存器依次经历三个关键步骤的演化：首先，整个 80 位状态执行循环左移 61 位的操作，实现比特位的高效洗牌；其次，对循环移位后位于最高位的 4 个比特（即寄存器的最高半字节）施加与加密轮函数完全相同的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4 \times 4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">4</span></span></span></span> S 盒进行非线性代换，防止攻击者利用滑动攻击（Slide Attack）或相关密钥攻击建立线性的轮间密钥依赖；最后，将一个随轮次单调递增的 5 位轮计数器（round_counter）异或到密钥寄存器的特定中间位上以打破轮间对称性。整个密钥扩展过程硬件结构极度轻巧，只需少量的触发器、一个单 S 盒及若干异或门即可维持流式供给。</p>
 <hr>
 <p><strong>在本文中，我们在80bit的实现上采集能量迹</strong></p>
 <h2 class="heading-element" id="能量迹采集"><span>能量迹采集</span>
@@ -314,15 +313,15 @@
 </blockquote></div><div class="post-footer" id="post-footer">
   <div class="post-info">
     <div class="post-info-line">
-      <div class="post-info-mod"><span title="更新于 2026-09-11 22:11:03">更新于 2026-09-11&nbsp;</span>
+      <div class="post-info-mod"><span title="更新于 2026-12-06 20:44:44">更新于 2026-12-06&nbsp;</span>
       </div><div class="post-info-license">
             <span>CC 4.0</span>
           </div></div><div class="post-info-line">
-        <div class="post-info-md"><span><a href="/posts/c8fd81f/index.md" title="阅读原始文档" class="link-to-markdown">阅读原始文档</a></span></div>
+        <div class="post-info-md"><span><a href="/posts/c8fd81f/index.md" title="阅读原始文档" class="link-to-markdown">阅读原始文档</a></span><span><a href="vscode://file/C:%5cM0nk3y%5cmyblog%5ccontent%5cposts%5cpresent%5cindex.md" title="在编辑器中打开" target="_blank" rel="external nofollow noopener noreferrer" class="link-to-vscode">在编辑器中打开</a></span></div>
         <div class="post-info-share">
-          <span><a href="javascript:void(0);" title="分享到 X" data-sharer="twitter" data-url="http://www.i4mhmh.cn/posts/c8fd81f/" data-title="对PRESENT算法的侧信道分析全流程" data-hashtags="侧信道分析实战"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="http://www.i4mhmh.cn/posts/c8fd81f/" data-hashtag="侧信道分析实战"><i class="fa-brands fa-facebook-square" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="http://www.i4mhmh.cn/posts/c8fd81f/" data-title="对PRESENT算法的侧信道分析全流程"><i class="fa-brands fa-weibo" aria-hidden="true"></i></a>
+          <span><a href="javascript:void(0);" title="分享到 X" data-sharer="twitter" data-url="http://localhost:1313/posts/c8fd81f/" data-title="对PRESENT算法的侧信道分析全流程" data-hashtags="侧信道分析实战"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+  <a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="http://localhost:1313/posts/c8fd81f/" data-hashtag="侧信道分析实战"><i class="fa-brands fa-facebook-square" aria-hidden="true"></i></a>
+  <a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="http://localhost:1313/posts/c8fd81f/" data-title="对PRESENT算法的侧信道分析全流程"><i class="fa-brands fa-weibo" aria-hidden="true"></i></a>
   </span>
         </div>
       </div></div>
@@ -361,7 +360,7 @@
 </nav></div>
       </div>
     </dialog></main><footer class="footer">
-    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.157.0"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.3"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
+    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.171.1"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.3"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
         </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright" aria-hidden="true"></i>
             <span itemprop="copyrightYear">2022 - 2026</span><span class="author" itemprop="copyrightHolder">
               <a href="https://github.com/i4mhmh" target="_blank" rel="external nofollow noopener noreferrer">M0nk3y</a></span></div><div class="footer-line visitor">
@@ -371,5 +370,5 @@
     <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
   </noscript>
 </div><link rel="preload" href="/lib/katex/katex.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="/lib/katex/katex.min.css"></noscript><link rel="stylesheet" href="/lib/cookieconsent/cookieconsent.min.css"><link rel="stylesheet" href="/lib/pace/themes/blue/pace-theme-minimal.css"><script src="/lib/autocomplete/autocomplete.min.js" defer></script><script src="/lib/fuse/fuse.min.js" defer></script><script src="/lib/sharer/sharer.min.js" async defer></script><script src="/lib/katex/copy-tex.min.js" defer></script><script src="/lib/cookieconsent/cookieconsent.min.js" defer></script><script src="/lib/pangu/pangu.min.js" defer></script><script src="https://vercount.one/js" async defer></script><script src="/lib/pace/pace.min.js" async defer></script><script src="/js/config/c8fd81f87cb1923d7928481d815e6446.js" defer></script><script src="/js/theme.min.js" defer></script></body>
+    <noscript><link rel="stylesheet" href="/lib/katex/katex.min.css"></noscript><link rel="stylesheet" href="/lib/cookieconsent/cookieconsent.min.css"><link rel="stylesheet" href="/lib/pace/themes/blue/pace-theme-minimal.css"><script src="/lib/autocomplete/autocomplete.min.js" defer></script><script src="/lib/fuse/fuse.min.js" defer></script><script src="/lib/sharer/sharer.min.js" async defer></script><script src="/lib/katex/copy-tex.min.js" defer></script><script src="/lib/cookieconsent/cookieconsent.min.js" defer></script><script src="/lib/pangu/pangu.min.js" defer></script><script src="/lib/pace/pace.min.js" async defer></script><script src="/js/config/c8fd81f87cb1923d7928481d815e6446.js" defer></script><script src="/js/theme.min.js" defer></script></body>
 </html>

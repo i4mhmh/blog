@@ -2,53 +2,53 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>基于深度学习的侧信道分析 - 标签 - M0nk3y</title>
-    <link>http://www.i4mhmh.cn/tags/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/</link>
+    <link>http://localhost:1313/tags/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/</link>
     <description>M0nk3y</description>
-    <generator>Hugo 0.157.0 &amp; FixIt v0.4.3</generator>
+    <generator>Hugo 0.171.1 &amp; FixIt v0.4.3</generator>
     <language>zh-CN</language>
     <managingEditor>i4mhmh@outlook.com (M0nk3y)</managingEditor>
     <webMaster>i4mhmh@outlook.com (M0nk3y)</webMaster>
     <copyright>M0nk3y</copyright>
-    <lastBuildDate>Wed, 03 Jun 2026 23:31:47 +0800</lastBuildDate>
-    <atom:link href="http://www.i4mhmh.cn/tags/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 20:44:44 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E7%9A%84%E4%BE%A7%E4%BF%A1%E9%81%93%E5%88%86%E6%9E%90/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>文献阅读笔记-Scoring the predictions: a way to improve  profiling side-channel attacks</title>
-      <link>http://www.i4mhmh.cn/posts/c2151a7/</link>
+      <link>http://localhost:1313/posts/c2151a7/</link>
       <pubDate>Wed, 27 May 2026 21:30:00 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://www.i4mhmh.cn/posts/c2151a7/</guid>
-      <category domain="http://www.i4mhmh.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <guid>http://localhost:1313/posts/c2151a7/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
       <description>&lt;p&gt;这篇论文的思路非常有意思，而且说实话，读完之后你会觉得&amp;quot;这个想法很自然啊，为什么以前没人这么做？&amp;quot;——而往往这种反应恰恰说明这是一篇好论文。&lt;/p&gt;</description>
     </item>
     <item>
       <title>文献阅读笔记-AutoProfile Automated Profiling in Deep Learning-Based Side-Channel Analysis</title>
-      <link>http://www.i4mhmh.cn/posts/autoprofile-dl-sca/</link>
+      <link>http://localhost:1313/posts/autoprofile-dl-sca/</link>
       <pubDate>Fri, 22 May 2026 12:40:00 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://www.i4mhmh.cn/posts/autoprofile-dl-sca/</guid>
-      <category domain="http://www.i4mhmh.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <guid>http://localhost:1313/posts/autoprofile-dl-sca/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
       <description>文献阅读笔记-AutoProfile Automated Profiling in Deep Learning-Based Side-Channel Analysis</description>
     </item>
     <item>
       <title>文献阅读笔记-Methodology for Efficient CNN  Architectures in Profiling Attacks</title>
-      <link>http://www.i4mhmh.cn/posts/940b60b/</link>
+      <link>http://localhost:1313/posts/940b60b/</link>
       <pubDate>Tue, 24 Mar 2026 20:15:57 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://www.i4mhmh.cn/posts/940b60b/</guid>
-      <category domain="http://www.i4mhmh.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <guid>http://localhost:1313/posts/940b60b/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
       <description>文献阅读笔记-Methodology for Efficient CNN  Architectures in Profiling Attacks</description>
     </item>
     <item>
       <title>文献阅读笔记-Enhancing Model Generalization for Efficient Cross-Device Side-Channel Analysis</title>
-      <link>http://www.i4mhmh.cn/posts/b203b87/</link>
+      <link>http://localhost:1313/posts/b203b87/</link>
       <pubDate>Thu, 12 Mar 2026 14:34:53 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://www.i4mhmh.cn/posts/b203b87/</guid>
-      <category domain="http://www.i4mhmh.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <guid>http://localhost:1313/posts/b203b87/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
       <description>&lt;p&gt;基于深度学习的侧信道分析技术受到侧信道分析社区的广泛关注，许多已有工作已证实该技术的有效性。然而，最近的研究发现了在现实侧信道分析场景中的挑战，即分析与攻击阶段对应的是不同的设备，现有模型存在可移植性的问题。&lt;/p&gt;</description>
     </item>
     <item>
       <title>文献阅读笔记-Study of Deep Learning Techniques for  Side-Channel Analysis and Introduction to ASCAD Database</title>
-      <link>http://www.i4mhmh.cn/posts/8554e79/</link>
+      <link>http://localhost:1313/posts/8554e79/</link>
       <pubDate>Sun, 08 Mar 2026 22:11:31 +0800</pubDate><author>i4mhmh@outlook.com (M0nk3y)</author>
-      <guid>http://www.i4mhmh.cn/posts/8554e79/</guid>
-      <category domain="http://www.i4mhmh.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      <guid>http://localhost:1313/posts/8554e79/</guid>
+      <category domain="http://localhost:1313/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
       <description>&lt;p&gt;模板攻击逐渐成为侧信道分析中广泛采用的分析方法，通过在副本设备上学习目标设备的行为和敏感中间值之间的关系，建立能拟合不同中间值分布的模型，并将其应用在目标设备上完成密钥的恢复。目前（2019年），侧信道社区仅讨论了将机器学习方法应用在模板攻击中的可行性以及实现标准，现有工作不具备可复现性。基于上述问题，本文研究并将深度学习模型应用在模板攻击中，通过多组实验验证不同超参数组合下模型的攻击效果，给出基准模型，最重要的是，论文发布了侧信道分析的公开数据集（ASCAD），并公开了训练及测试的源代码，为后续侧信道分析的开展奠定了基础。&lt;/p&gt;</description>
     </item>
   </channel>

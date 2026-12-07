@@ -101,5 +101,5 @@ Scoring Loss 是从 Zaid 等人的 Ranking Loss 改过来的，核心差别在�
 ---
 
 > 作者: [M0nk3y](https://github.com/i4mhmh)  
-> URL: http://www.i4mhmh.cn/posts/c2151a7/  
+> URL: http://localhost:1313/posts/c2151a7/  
 

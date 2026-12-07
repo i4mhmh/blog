@@ -131,5 +131,5 @@ Onecyclelr是一个很有效的回调函数，
 ---
 
 > 作者: [M0nk3y](https://github.com/i4mhmh)  
-> URL: http://www.i4mhmh.cn/posts/940b60b/  
+> URL: http://localhost:1313/posts/940b60b/  
 

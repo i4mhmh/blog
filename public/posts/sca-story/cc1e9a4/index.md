@@ -128,19 +128,9 @@ events:
     content: IOT-J 修完提交
   - timestamp: 2026-09-07
     content: 第三篇论文已出实验结果
+  - timestamp: 2026-11-07
+    content: IOT-J Accept🎇
 ```
-
-🐶
-
-```timeline {animation=true}
-events:
-  - timestamp: 2026-09-15
-    content: IOTJ Under Review
-  - timestamp: 2026-09-18
-    content: IOTJ Under review
-```
-
-
 
 
 
@@ -149,5 +139,5 @@ events:
 ---
 
 > 作者: [M0nk3y](https://github.com/i4mhmh)  
-> URL: http://www.i4mhmh.cn/posts/sca-story/cc1e9a4/  
+> URL: http://localhost:1313/posts/sca-story/cc1e9a4/  
 
