@@ -1,5 +1,5 @@
 {
-  "hugoVersion": "0.157.0",
-  "buildCommand": "hugo --minify --gc",
+  "hugoVersion": "0.171.1",
+  "buildCommand": "mkdir -p /tmp/ds && (command -v curl >/dev/null && curl -fsSL -o /tmp/ds.tar.gz https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz || wget -qO /tmp/ds.tar.gz https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz) && tar -xzf /tmp/ds.tar.gz -C /tmp/ds --strip-components=1 && export PATH=\"/tmp/ds:$PATH\" && sass --version && hugo --minify --gc",
   "outputDirectory": "public"
 }

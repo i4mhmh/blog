@@ -11,9 +11,9 @@
   @include blur;
 }
 
-@import '_single';
-@import '_special';
-@import '_archive';
+@import '_single/_index';
+@import '_special/_index';
+@import '_archive/_index';
 @import 'home';
 @import '404';
 @import 'offline';

@@ -182,4 +182,6 @@ $github-corner-fill: $header-background-color-dark !default;
 $github-corner-fill-dark: $header-background-color !default;
 // ========== GitHub Corners ========== //
 
-@import '_maps';
+// 显式指向 _index.scss：Dart Sass 编译 Hugo 模板生成的虚拟资源时
+// 无法解析「目录式」导入，写成具体入口后新旧编译器都能用
+@import '_maps/_index';
