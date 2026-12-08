@@ -2,3 +2,26 @@
 // Custom style
 // 自定义样式
 // ==============================
+
+// 正文图片居中
+// 1) 裸 <img> 块：Markdown 中直接写的 HTML 图片（如 Typora 导出的带 zoom 样式的图）
+// 2) 独占一段的 Markdown 图片：![](xxx.png)，含被链接包裹的 [![](xxx.png)](url)
+#content {
+  > img {
+    display: block;
+    margin: 1rem auto;
+  }
+
+  > p:has(> img:only-child),
+  > p:has(> a:only-child > img) {
+    text-align: center;
+  }
+}
+
+// 修复行间公式上下被裁切
+// 主题对 .katex-display 设了 overflow-x: auto / overflow-y: hidden，
+// 求和号上下标、分式等会超出行盒上边界，超出的部分就被裁掉。
+// 上下留白把裁切框撑开，同时保留超宽公式的横向滚动。
+#content .katex-display {
+  padding: 0.6em 0;
+}
