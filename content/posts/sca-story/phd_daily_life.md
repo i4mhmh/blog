@@ -113,13 +113,13 @@ events:
   - timestamp: 2026-01-06
     content: 讨论方案，重启实验，修改论文
   - timestamp: 2026-02-07
-    content: 第一篇论文投稿-TCAD
+    content: 第一篇论文投稿-TCAD🌟
   - timestamp: 2026-02-17
     content: TCAD 状态更新：Reviewers Invited
   - timestamp: 2026-05-05
     content: 审稿人给了十几条意见，需要补实验，但是AE拒了
   - timestamp: 2026-05-22
-    content: 改了一下，转投Iot-J
+    content: 改了一下，转投Iot-J🌟
   - timestamp: 2026-05-29
     content: 第二篇论文初稿完成🌟🌟
   - timestamp: 2026-06-21
@@ -140,6 +140,14 @@ events:
     content: 第三篇论文已出实验结果
   - timestamp: 2026-11-07
     content: IOT-J Accept🎇
+  - timestamp: 2026-11-28
+    content: 开始撰写第三篇论文 🌟🌟🌟
+  - timestamp: 2026-12-13
+    content: 第二篇论文投稿-TCAD 🌟🌟
+  - timestamp: 2026-12-18
+    content: 第三篇论文初稿完成 🌟🌟🌟
+  - timestamp: 2026-12-19
+    content: GPT禁止讨论与侧信道分析相关的话题，我才明白那句，时代的一粒灰，落在个人头上，就是一座山！！！
 ```
 
 
